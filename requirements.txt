@@ -2,3 +2,8 @@ mcp>=1.9,<2
 uvicorn>=0.30,<1
 starlette>=1.1,<2
 httpx>=0.27,<1
+
+# Security floors for transitive deps (critical CVEs in older releases).
+certifi>=2026.10.18
+PyJWT>=2.14.0
+anyio>=4.14.2
